@@ -1,0 +1,69 @@
+{
+  "项目": null,
+  "年度": null,
+  "实际": {
+    "收入": null,
+    "GOP": null,
+    "来源": null
+  },
+  "预算": {
+    "批准": false,
+    "来源": null,
+    "可售间夜": null,
+    "出租率": null,
+    "房价": null,
+    "客房收入": null,
+    "餐饮收入": null,
+    "其他收入": null,
+    "费用": null,
+    "GOP": null
+  },
+  "合同": {
+    "已核对": false,
+    "来源": null,
+    "收入调整": null,
+    "费用调整": null,
+    "调整依据": null,
+    "基本费率": null,
+    "另扣基本费": null,
+    "模式": null,
+    "预算同口径": null,
+    "奖励率": null,
+    "封顶率": null,
+    "申报合计": null,
+    "累计预提": null,
+    "已付": null
+  },
+  "总经理": {
+    "批准": false,
+    "来源": null,
+    "否决": null,
+    "目标奖金": null,
+    "指标": [
+      {
+        "名称": null,
+        "方向": null,
+        "目标": null,
+        "实际": null,
+        "权重": null,
+        "上限": null
+      }
+    ]
+  },
+  "业主内部": {
+    "批准": false,
+    "来源": null,
+    "否决": null,
+    "目标奖金": null,
+    "指标": [
+      {
+        "名称": null,
+        "方向": null,
+        "目标": null,
+        "实际": null,
+        "权重": null,
+        "上限": null
+      }
+    ]
+  }
+}

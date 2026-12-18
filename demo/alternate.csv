@@ -1,0 +1,15 @@
+Illustrative hotel
+Item,Plan,Prior,Actual
+Available,2400,2400,2400
+Sold,1800,1650,1750
+Rooms,90,82.5,91
+Food,20,23,24
+Other,5,5,5
+Revenue subtotal,115,110.5,120
+Payroll,-30,-29,-31
+COGS,-8,-8,-9
+Power,-6,-6,-6
+Commission,-7,-7,-8
+Repairs,-4,-4,-10
+Promotion,-3,-3,-3
+GOP,57,53.5,53

@@ -1,0 +1,6 @@
+{
+ "酒店":"示范乙店","期间":"演练月","单位":"万元","费用符号":"负",
+ "表头行":2,"列":["Item","Actual","Plan","Prior"],
+ "映射":{"Available":"可售间夜","Sold":"售出间夜","Rooms":"客房收入","Food":"餐饮收入","Other":"其他收入","Payroll":"人工成本","COGS":"餐饮成本","Power":"能源费用","Commission":"渠道佣金","Repairs":"其他费用","Promotion":"其他费用","GOP":"报表GOP"},
+ "排除":["Revenue subtotal"]
+}
